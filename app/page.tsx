@@ -63,28 +63,46 @@ export default function Home() {
 
       </section>
 
-    {/* About Section */}
+{/* About Section */}
 
-    <section className="bg-zinc-900 py-24 px-8">
+<section id="about" className="bg-zinc-900 px-6 py-24 sm:px-8">
+  <div className="mx-auto max-w-6xl">
 
-      <div className="max-w-6xl mx-auto">
+    <div className="mx-auto max-w-4xl text-center">
 
-        <h2 className="text-5xl font-bold text-center mb-12">
-          About IFEEMPIRE
-        </h2>
+      <p className="mb-5 text-sm font-bold uppercase tracking-[0.3em] text-yellow-400">
+        Who We Are
+      </p>
 
-        <p className="text-gray-300 text-xl leading-10 text-center max-w-4xl mx-auto">
-          IFEEMPIRE is a technology-driven company committed to building secure,
-          innovative and scalable digital solutions for businesses across Africa
-          and beyond. We specialize in cybersecurity, software development,
-          artificial intelligence, cloud technologies and IT consulting,
-          empowering organizations to grow confidently in a rapidly evolving
-          digital world.
-        </p>
+      <h2 className="mb-10 text-4xl font-extrabold sm:text-5xl">
+        About <span className="text-yellow-400">IFEEMPIRE</span>
+      </h2>
 
-      </div>
+      <p className="text-lg leading-9 text-gray-300 sm:text-xl sm:leading-10">
+        IFEEMPIRE is a technology-driven business focused on helping
+        organizations build stronger digital foundations, solve
+        technology challenges and embrace opportunities in the
+        digital economy.
+      </p>
 
-    </section>
+      <p className="mt-6 text-lg leading-9 text-gray-400 sm:text-xl sm:leading-10">
+        Through website development, IT support and cybersecurity
+        solutions, we aim to make technology more accessible,
+        practical and secure for businesses across Africa and
+        international markets.
+      </p>
+
+      <p className="mt-6 text-lg leading-9 text-gray-400 sm:text-xl sm:leading-10">
+        Our vision is to grow beyond traditional technology services
+        by developing intelligent digital solutions that create
+        opportunities, improve businesses and contribute to
+        Africa's digital advancement.
+      </p>
+
+    </div>
+
+  </div>
+</section>
        
     {/* Services Section */}
 <Services />
@@ -94,145 +112,244 @@ export default function Home() {
 
 {/* Statistics Section */}
 
-<section className="bg-black py-24 px-8">
+{/* Our Impact Section */}
 
-  <div className="max-w-7xl mx-auto">
+<section className="bg-black px-6 py-24 sm:px-8">
 
-    <h2 className="text-5xl font-bold text-center mb-16">
-      Our Impact
-    </h2>
+  <div className="mx-auto max-w-7xl">
 
-    <div className="grid grid-cols-2 lg:grid-cols-4 gap-10 text-center">
+    <div className="mb-16 text-center">
 
-      <div className="bg-zinc-900 rounded-2xl p-10 hover:scale-105 transition">
-        <h3 className="text-6xl font-extrabold text-yellow-400">
-          50+
+      <p className="mb-5 text-sm font-bold uppercase tracking-[0.3em] text-yellow-400">
+        Our Direction
+      </p>
+
+      <h2 className="text-4xl font-extrabold sm:text-5xl">
+        Building for a <span className="text-yellow-400">Digital Future</span>
+      </h2>
+
+      <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-400">
+        We believe technology should create opportunities,
+        strengthen businesses and contribute to sustainable
+        development across Africa and beyond.
+      </p>
+
+    </div>
+
+    <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+
+      <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-8 text-center transition hover:border-yellow-500/50">
+        <h3 className="mb-4 text-3xl font-extrabold text-yellow-400">
+          Innovation
         </h3>
-
-        <p className="mt-4 text-gray-400 text-lg">
-          Projects Delivered
+        <p className="leading-7 text-gray-400">
+          Developing practical digital solutions that address
+          real business challenges.
         </p>
       </div>
 
-      <div className="bg-zinc-900 rounded-2xl p-10 hover:scale-105 transition">
-        <h3 className="text-6xl font-extrabold text-yellow-400">
-          99.9%
+      <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-8 text-center transition hover:border-yellow-500/50">
+        <h3 className="mb-4 text-3xl font-extrabold text-yellow-400">
+          Security
         </h3>
-
-        <p className="mt-4 text-gray-400 text-lg">
-          Secure Uptime
+        <p className="leading-7 text-gray-400">
+          Making digital trust and responsible technology
+          practices central to our work.
         </p>
       </div>
 
-      <div className="bg-zinc-900 rounded-2xl p-10 hover:scale-105 transition">
-        <h3 className="text-6xl font-extrabold text-yellow-400">
-          24/7
+      <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-8 text-center transition hover:border-yellow-500/50">
+        <h3 className="mb-4 text-3xl font-extrabold text-yellow-400">
+          Opportunity
         </h3>
-
-        <p className="mt-4 text-gray-400 text-lg">
-          Client Support
+        <p className="leading-7 text-gray-400">
+          Helping businesses leverage technology to reach
+          new opportunities and markets.
         </p>
       </div>
 
-      <div className="bg-zinc-900 rounded-2xl p-10 hover:scale-105 transition">
-        <h3 className="text-6xl font-extrabold text-yellow-400">
-          Africa
+      <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-8 text-center transition hover:border-yellow-500/50">
+        <h3 className="mb-4 text-3xl font-extrabold text-yellow-400">
+          Africa First
         </h3>
-
-        <p className="mt-4 text-gray-400 text-lg">
-          Our First Market
+        <p className="leading-7 text-gray-400">
+          Building with African businesses in mind while
+          serving opportunities beyond the continent.
         </p>
       </div>
+
+    </div>
+
+  </div>
+
+
+{/* Featured Projects */}
+
+<section id="projects" className="bg-zinc-900 px-6 py-24 sm:px-8">
+
+  <div className="mx-auto max-w-7xl">
+
+    <div className="mb-16 text-center">
+
+      <p className="mb-5 text-sm font-bold uppercase tracking-[0.3em] text-yellow-400">
+        Our Portfolio
+      </p>
+
+      <h2 className="text-4xl font-extrabold sm:text-5xl">
+        Ideas Into <span className="text-yellow-400">Digital Solutions</span>
+      </h2>
+
+      <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-400">
+        Explore our developing portfolio of digital concepts and
+        technology projects. Each represents our commitment to
+        practical innovation, security and business growth.
+      </p>
+
+    </div>
+
+    <div className="grid gap-8 md:grid-cols-2">
+
+      {/* Project 1 */}
+
+      <div className="rounded-2xl border border-yellow-500/30 bg-black p-8 transition duration-300 hover:-translate-y-2 hover:border-yellow-500">
+
+        <div className="mb-6 flex items-center justify-between">
+
+          <span className="text-4xl">🌐</span>
+
+          <span className="rounded-full border border-yellow-500/30 bg-yellow-500/10 px-4 py-2 text-xs font-bold text-yellow-400">
+            IN DEVELOPMENT
+          </span>
+
+        </div>
+
+        <h3 className="mb-4 text-2xl font-bold text-white">
+          IFEEMPIRE Corporate Website
+        </h3>
+
+        <p className="leading-8 text-gray-400">
+          Our own digital platform, designed to establish the
+          IFEEMPIRE brand, showcase our services and create a
+          professional online experience for our customers.
+        </p>
+
+        <p className="mt-6 text-sm font-semibold text-yellow-400">
+          Website Development · Responsive Design
+        </p>
+
+      </div>
+
+      {/* Project 2 */}
+
+      <div className="rounded-2xl border border-zinc-800 bg-black p-8 transition duration-300 hover:-translate-y-2 hover:border-yellow-500">
+
+        <div className="mb-6 flex items-center justify-between">
+
+          <span className="text-4xl">💻</span>
+
+          <span className="rounded-full border border-zinc-700 bg-zinc-800 px-4 py-2 text-xs font-bold text-gray-300">
+            CONCEPT PROJECT
+          </span>
+
+        </div>
+
+        <h3 className="mb-4 text-2xl font-bold text-white">
+          Small Business Website Solution
+        </h3>
+
+        <p className="leading-8 text-gray-400">
+          A proposed modern website solution to help small
+          businesses showcase their products, communicate
+          with customers and establish a credible online presence.
+        </p>
+
+        <p className="mt-6 text-sm font-semibold text-yellow-400">
+          Web Design · Business Digital Presence
+        </p>
+
+      </div>
+
+      {/* Project 3 */}
+
+      <div className="rounded-2xl border border-zinc-800 bg-black p-8 transition duration-300 hover:-translate-y-2 hover:border-yellow-500">
+
+        <div className="mb-6 flex items-center justify-between">
+
+          <span className="text-4xl">🔐</span>
+
+          <span className="rounded-full border border-zinc-700 bg-zinc-800 px-4 py-2 text-xs font-bold text-gray-300">
+            CONCEPT PROJECT
+          </span>
+
+        </div>
+
+        <h3 className="mb-4 text-2xl font-bold text-white">
+          Website Security Assessment
+        </h3>
+
+        <p className="leading-8 text-gray-400">
+          A proposed security assessment workflow focused on
+          identifying common website security weaknesses and
+          recommending practical protective measures.
+        </p>
+
+        <p className="mt-6 text-sm font-semibold text-yellow-400">
+          Cybersecurity · Website Protection
+        </p>
+
+      </div>
+
+      {/* Project 4 */}
+
+      <div className="rounded-2xl border border-zinc-800 bg-black p-8 transition duration-300 hover:-translate-y-2 hover:border-yellow-500">
+
+        <div className="mb-6 flex items-center justify-between">
+
+          <span className="text-4xl">🤖</span>
+
+          <span className="rounded-full border border-zinc-700 bg-zinc-800 px-4 py-2 text-xs font-bold text-gray-300">
+            PLANNED PROJECT
+          </span>
+
+        </div>
+
+        <h3 className="mb-4 text-2xl font-bold text-white">
+          AI Business Assistant
+        </h3>
+
+        <p className="leading-8 text-gray-400">
+          A planned intelligent assistant designed to help
+          businesses improve customer interactions, automate
+          routine tasks and access useful business information.
+        </p>
+
+        <p className="mt-6 text-sm font-semibold text-yellow-400">
+          Artificial Intelligence · Business Automation
+        </p>
+
+      </div>
+
+    </div>
+
+    <div className="mt-16 text-center">
+
+      <p className="text-lg text-gray-400">
+        Have an idea you'd like to bring to life?
+      </p>
+
+      <a
+        href="#contact"
+        className="mt-6 inline-flex items-center rounded-xl bg-yellow-500 px-8 py-4 font-bold text-black transition hover:bg-yellow-400"
+      >
+        Let's Build Something Together
+        <span className="ml-3">→</span>
+      </a>
 
     </div>
 
   </div>
 
 </section>
-{/* Featured Projects */}
-
-<section className="bg-zinc-900 py-24 px-8">
-
-  <div className="max-w-7xl mx-auto">
-
-    <h2 className="text-5xl font-bold text-center mb-6">
-      Featured Projects
-    </h2>
-
-    <p className="text-center text-gray-400 text-xl mb-16 max-w-3xl mx-auto">
-      Examples of the kinds of secure and innovative solutions
-      IFEEMPIRE is building.
-    </p>
-
-    <div className="grid md:grid-cols-2 gap-10">
-
-      <div className="bg-black rounded-2xl p-8 hover:scale-105 transition duration-300">
-        <h3 className="text-3xl font-bold mb-4">
-          🔐 Secure Banking Dashboard
-        </h3>
-
-        <p className="text-gray-400 leading-8">
-          A modern dashboard designed with strong authentication,
-          secure transactions and enterprise-level security principles.
-        </p>
-
-        <button className="mt-8 bg-yellow-500 text-black px-6 py-3 rounded-xl font-bold hover:bg-yellow-400 transition">
-          Coming Soon
-        </button>
-
-      </div>
-
-      <div className="bg-black rounded-2xl p-8 hover:scale-105 transition duration-300">
-        <h3 className="text-3xl font-bold mb-4">
-          🤖 AI Business Assistant
-        </h3>
-
-        <p className="text-gray-400 leading-8">
-          An intelligent assistant that helps businesses automate
-          customer support, reporting and daily operations.
-        </p>
-
-        <button className="mt-8 bg-yellow-500 text-black px-6 py-3 rounded-xl font-bold hover:bg-yellow-400 transition">
-          Coming Soon
-        </button>
-
-      </div>
-
-      <div className="bg-black rounded-2xl p-8 hover:scale-105 transition duration-300">
-        <h3 className="text-3xl font-bold mb-4">
-          📊 Business Analytics Platform
-        </h3>
-
-        <p className="text-gray-400 leading-8">
-          A platform that transforms business data into actionable
-          insights using modern dashboards and AI.
-        </p>
-
-        <button className="mt-8 bg-yellow-500 text-black px-6 py-3 rounded-xl font-bold hover:bg-yellow-400 transition">
-          Coming Soon
-        </button>
-
-      </div>
-
-      <div className="bg-black rounded-2xl p-8 hover:scale-105 transition duration-300">
-        <h3 className="text-3xl font-bold mb-4">
-          🌐 Enterprise Corporate Website
-        </h3>
-
-        <p className="text-gray-400 leading-8">
-          Premium corporate websites engineered for performance,
-          accessibility, security and business growth.
-        </p>
-
-        <button className="mt-8 bg-yellow-500 text-black px-6 py-3 rounded-xl font-bold hover:bg-yellow-400 transition">
-          Coming Soon
-        </button>
-
-      </div>
-
-    </div>
-
-  </div>
 
 </section>
 {/* Contact Section */}

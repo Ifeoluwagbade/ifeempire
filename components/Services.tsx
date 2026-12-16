@@ -1,113 +1,170 @@
+import Link from "next/link";
 import {
   FaShieldAlt,
   FaLaptopCode,
-  FaRobot,
-  FaCloud,
   FaTools,
-  FaChartLine,
+  FaArrowRight,
 } from "react-icons/fa";
+
+const services = [
+  {
+    icon: FaLaptopCode,
+    number: "01",
+    title: "Website & Digital Solutions",
+    description:
+      "We help businesses establish a professional online presence with modern, responsive and user-friendly websites.",
+    features: [
+      "Business and corporate websites",
+      "Landing pages and portfolio websites",
+      "Website updates and maintenance",
+      "Mobile-responsive web experiences",
+    ],
+  },
+  {
+    icon: FaTools,
+    number: "02",
+    title: "IT Support & Technology Solutions",
+    description:
+      "We help businesses resolve everyday technology challenges, maintain their IT systems and improve operational efficiency.",
+    features: [
+      "Computer and software troubleshooting",
+      "Network connectivity support",
+      "IT maintenance and technical assistance",
+      "Technology setup and recommendations",
+    ],
+  },
+  {
+    icon: FaShieldAlt,
+    number: "03",
+    title: "Cybersecurity & Website Protection",
+    description:
+      "We help businesses strengthen their digital security through practical security reviews, protective measures and guidance.",
+    features: [
+      "Website security reviews",
+      "Basic vulnerability assessments",
+      "Security configuration and hardening",
+      "Cybersecurity awareness and guidance",
+    ],
+  },
+];
 
 export default function Services() {
   return (
-    <section id="services" className="bg-black py-24 px-8">
-      <div className="max-w-7xl mx-auto">
+    <section
+      id="services"
+      className="bg-black px-6 py-24 sm:px-8"
+    >
+      <div className="mx-auto max-w-7xl">
 
-        <h2 className="text-5xl font-bold text-center mb-16">
-          Our Services
-        </h2>
+        {/* Section Heading */}
+        <div className="mx-auto mb-16 max-w-3xl text-center">
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <p className="mb-5 text-sm font-bold uppercase tracking-[0.3em] text-yellow-400">
+            What We Do
+          </p>
 
-          <div className="bg-zinc-900 rounded-2xl p-8 hover:border hover:border-yellow-500 hover:-translate-y-2 transition duration-300">
-            <div className="text-5xl text-yellow-400 mb-6">
-              <FaShieldAlt />
-            </div>
+          <h2 className="text-4xl font-extrabold leading-tight sm:text-5xl md:text-6xl">
+            Technology Solutions
+            <span className="block text-yellow-400">
+              That Move Business Forward.
+            </span>
+          </h2>
 
-            <h3 className="text-2xl font-bold mb-4">
-              Cybersecurity
-            </h3>
+          <p className="mt-7 text-lg leading-8 text-gray-400">
+            From building your digital presence to strengthening
+            your technology infrastructure, we help businesses
+            operate, compete and grow in a digital world.
+          </p>
 
-            <p className="text-gray-400 leading-8">
-              Protecting organizations through security assessments,
-              vulnerability management, penetration testing and
-              cybersecurity consulting.
-            </p>
-          </div>
+        </div>
 
-          <div className="bg-zinc-900 rounded-2xl p-8 hover:border hover:border-yellow-500 hover:-translate-y-2 transition duration-300">
-            <div className="text-5xl text-yellow-400 mb-6">
-              <FaLaptopCode />
-            </div>
+        {/* Service Cards */}
+        <div className="grid gap-8 lg:grid-cols-3">
 
-            <h3 className="text-2xl font-bold mb-4">
-              Software Development
-            </h3>
+          {services.map((service) => {
+            const Icon = service.icon;
 
-            <p className="text-gray-400 leading-8">
-              Building secure web applications, enterprise software,
-              business automation systems and scalable digital platforms.
-            </p>
-          </div>
+            return (
+              <div
+                key={service.number}
+                className="group rounded-2xl border border-zinc-800 bg-zinc-900/70 p-8 transition duration-300 hover:-translate-y-2 hover:border-yellow-500/60"
+              >
 
-          <div className="bg-zinc-900 rounded-2xl p-8 hover:border hover:border-yellow-500 hover:-translate-y-2 transition duration-300">
-            <div className="text-5xl text-yellow-400 mb-6">
-              <FaRobot />
-            </div>
+                <div className="mb-8 flex items-center justify-between">
 
-            <h3 className="text-2xl font-bold mb-4">
-              Artificial Intelligence
-            </h3>
+                  <div className="rounded-xl border border-yellow-500/20 bg-yellow-500/10 p-4 text-3xl text-yellow-400">
+                    <Icon />
+                  </div>
 
-            <p className="text-gray-400 leading-8">
-              Developing AI-powered business solutions, automation,
-              intelligent assistants and data-driven decision systems.
-            </p>
-          </div>
+                  <span className="text-sm font-bold tracking-widest text-zinc-600">
+                    {service.number}
+                  </span>
 
-          <div className="bg-zinc-900 rounded-2xl p-8 hover:border hover:border-yellow-500 hover:-translate-y-2 transition duration-300">
-            <div className="text-5xl text-yellow-400 mb-6">
-              <FaCloud />
-            </div>
+                </div>
 
-            <h3 className="text-2xl font-bold mb-4">
-              Cloud Computing
-            </h3>
+                <h3 className="mb-5 text-2xl font-bold text-white">
+                  {service.title}
+                </h3>
 
-            <p className="text-gray-400 leading-8">
-              Cloud migration, infrastructure management,
-              Microsoft Azure, AWS and hybrid cloud solutions.
-            </p>
-          </div>
+                <p className="mb-8 leading-8 text-gray-400">
+                  {service.description}
+                </p>
 
-          <div className="bg-zinc-900 rounded-2xl p-8 hover:border hover:border-yellow-500 hover:-translate-y-2 transition duration-300">
-            <div className="text-5xl text-yellow-400 mb-6">
-              <FaTools />
-            </div>
+                <div className="border-t border-zinc-800 pt-7">
 
-            <h3 className="text-2xl font-bold mb-4">
-              IT Consulting
-            </h3>
+                  <p className="mb-5 text-sm font-bold uppercase tracking-wider text-yellow-400">
+                    What We Offer
+                  </p>
 
-            <p className="text-gray-400 leading-8">
-              Helping businesses adopt modern technology,
-              improve efficiency and reduce operational risks.
-            </p>
-          </div>
+                  <ul className="space-y-4">
 
-          <div className="bg-zinc-900 rounded-2xl p-8 hover:border hover:border-yellow-500 hover:-translate-y-2 transition duration-300">
-            <div className="text-5xl text-yellow-400 mb-6">
-              <FaChartLine />
-            </div>
+                    {service.features.map((feature) => (
+                      <li
+                        key={feature}
+                        className="flex items-start gap-3 text-sm leading-6 text-gray-300"
+                      >
+                        <FaArrowRight className="mt-1 shrink-0 text-yellow-400" />
+                        {feature}
+                      </li>
+                    ))}
 
-            <h3 className="text-2xl font-bold mb-4">
-              Digital Transformation
-            </h3>
+                  </ul>
 
-            <p className="text-gray-400 leading-8">
-              End-to-end technology strategy, digital innovation,
-              automation and business transformation services.
-            </p>
-          </div>
+                </div>
+
+                <Link
+                  href="#contact"
+                  className="mt-9 inline-flex items-center gap-3 font-bold text-yellow-400 transition group-hover:gap-5"
+                >
+                  Discuss Your Project
+                  <FaArrowRight />
+                </Link>
+
+              </div>
+            );
+          })}
+
+        </div>
+
+        {/* Bottom CTA */}
+        <div className="mt-16 rounded-2xl border border-yellow-500/20 bg-gradient-to-r from-zinc-900 to-black px-8 py-12 text-center">
+
+          <h3 className="text-3xl font-bold text-white">
+            Have a project in mind?
+          </h3>
+
+          <p className="mx-auto mt-4 max-w-2xl leading-8 text-gray-400">
+            Let's discuss your business needs and explore how
+            technology can help you achieve your goals.
+          </p>
+
+          <Link
+            href="#contact"
+            className="mt-8 inline-flex items-center gap-3 rounded-xl bg-yellow-500 px-8 py-4 font-bold text-black transition hover:bg-yellow-400"
+          >
+            Let's Work Together
+            <FaArrowRight />
+          </Link>
 
         </div>
 
